@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>rock-paper-scissors-game ~ syakatech-x</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="game-container">
+            <header class="main-header">
+                <h2>Ayo main!</h2>
+            </header>
+
+            <section class="results-display">
+                <h2 class="player-choice-text">✊🏻</h2>
+                <h2 class="versus-text">vs</h2>
+                <h2 class="cpu-choice-text">✊🏻</h2>
+            </section>
+
+            <section class="score-board">
+                <h4>Menang : <span class="score-won-text">0</span></h4>
+                <div class="divider-vertical"></div>
+                <h4>Seri : <span class="score-draw-text">0</span></h4>
+                <div class="divider-vertical"></div>
+                <h4>Kalah : <span class="score-lost-text">0</span></h4>
+            </section>
+            
+            <section class="options-choice">
+              <div class="options-wrapper">
+                <button class="choice-btn" value="rock">✊🏻</button>
+                <h3 class="choice-label">Rock</h3>
+              </div>
+              <div class="options-wrapper">
+                <button class="choice-btn" value="scissors">✌🏻</button>
+                <h3 class="choice-label">Scissors</h3>
+              </div>
+              <div class="options-wrapper">
+                <button class="choice-btn" value="paper">🖐🏻</button>
+                <h3 class="choice-label">Paper</h3>
+              </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
